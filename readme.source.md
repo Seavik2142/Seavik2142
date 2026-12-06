@@ -1,9 +1,8 @@
 ```aura width=860 height=204 link="https://seavik-gamma.vercel.app/"
 <div style={{
-  width: '100%', height: '100%', background: '#08080c',
+  width: '100%', height: '100%', background: '#09090e',
   display: 'flex', alignItems: 'center', fontFamily: 'Inter',
-  position: 'relative', overflow: 'hidden', borderRadius: 18,
-  border: '1px solid rgba(110,80,220,0.22)'
+  position: 'relative', overflow: 'hidden', borderRadius: 18
 }}>
   <style>{`
     @keyframes float-slow {
@@ -34,7 +33,7 @@
     #status-dot { animation: badge-dot-pulse 2.2s ease-in-out infinite; }
   `}</style>
 
-  <svg width="860" height="204" style={{ position: 'absolute', top: 0, left: 0 }}>
+  <svg width="860" height="204" viewBox="0 0 860 204" style={{ position: 'absolute', top: 0, left: 0 }}>
     <defs>
       <radialGradient id="g1" cx="50%" cy="50%" r="50%">
         <stop offset="0%" stopColor="rgba(110,20,210,0.72)" />
@@ -71,8 +70,9 @@
     <ellipse id="glow-4" cx="760" cy="40" rx="180" ry="130" fill="url(#g4)" />
     <ellipse id="glow-5" cx="310" cy="192" rx="170" ry="130" fill="url(#g5)" />
 
-    <rect x="1" y="1" width="858" height="202" rx="18" fill="none" stroke="url(#hero-beam)" strokeWidth="1.8" strokeDasharray="240 1890" strokeLinecap="round" opacity="0.88">
-      <animate attributeName="stroke-dashoffset" from="2130" to="0" dur="10s" repeatCount="indefinite" />
+    <rect x="1" y="1" width="858" height="202" rx="17" fill="none" stroke="rgba(148,163,184,0.2)" strokeWidth="1.2" />
+    <rect x="1" y="1" width="858" height="202" rx="17" fill="none" stroke="url(#hero-beam)" strokeWidth="2" strokeDasharray="260 1860" strokeLinecap="round" opacity="0.92">
+      <animate attributeName="stroke-dashoffset" from="2120" to="0" dur="9s" repeatCount="indefinite" />
     </rect>
   </svg>
 
@@ -94,9 +94,7 @@
         padding: '4px 11px', borderRadius: 999,
         background: 'rgba(16,185,129,0.14)', border: '1px solid rgba(16,185,129,0.38)',
       }}>
-        <svg width="8" height="8" viewBox="0 0 8 8">
-          <circle id="status-dot" cx="4" cy="4" r="3.5" fill="#34d399" />
-        </svg>
+        <div style={{ width: 7, height: 7, borderRadius: 99, background: '#34d399' }} />
         <span style={{ color: '#6ee7b7', fontSize: 11, fontWeight: 600 }}>Open to ML Roles</span>
       </div>
     </div>
@@ -118,90 +116,178 @@
 </div>
 ```
 
-```aura width=152 height=46 link="https://seavik-gamma.vercel.app/" inline align=center
-<div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%', height: '100%' }}>
-  <div style={{ display: 'flex', width: 140, height: 42 }}>
-    <SocialMediaButton
-      icon="https://cdn.simpleicons.org/vercel/ffffff"
-      text="Portfolio"
-      backgroundColor="#111116"
-      width={140}
-      height={42}
-      gradientStops={[
-        { offset: '0%', color: '#ffffff' },
-        { offset: '15%', color: '#111116' },
-        { offset: '50%', color: '#38bdf8' },
-        { offset: '65%', color: '#a78bfa' },
-        { offset: '85%', color: '#111116' },
-        { offset: '100%', color: '#555555' },
-      ]}
-    />
+```aura width=156 height=48 link="https://seavik-gamma.vercel.app/" inline align=center
+<div style={{
+  position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center',
+  width: '100%', height: '100%', fontFamily: 'Inter'
+}}>
+  <style>{`
+    @keyframes bp-glow { 0%, 100% { transform: translateX(-18px); opacity: 0.45; } 50% { transform: translateX(18px); opacity: 0.85; } }
+    #bp-orb { animation: bp-glow 4.5s ease-in-out infinite; }
+  `}</style>
+  <svg width="156" height="48" viewBox="0 0 156 48" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="bp-bg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stopColor="#161824" />
+        <stop offset="100%" stopColor="#0d0e16" />
+      </linearGradient>
+      <radialGradient id="bp-rad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stopColor="rgba(56,189,248,0.34)" />
+        <stop offset="100%" stopColor="rgba(56,189,248,0)" />
+      </radialGradient>
+      <linearGradient id="bp-stroke" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#38bdf8" />
+        <stop offset="50%" stopColor="#a78bfa" />
+        <stop offset="100%" stopColor="#e0f2fe" />
+      </linearGradient>
+      <clipPath id="bp-clip">
+        <rect x="6" y="4" width="144" height="40" rx="20" />
+      </clipPath>
+    </defs>
+    <rect x="6" y="4" width="144" height="40" rx="20" fill="url(#bp-bg)" />
+    <g clipPath="url(#bp-clip)">
+      <ellipse id="bp-orb" cx="78" cy="40" rx="54" ry="22" fill="url(#bp-rad)" />
+    </g>
+    <rect x="6" y="4" width="144" height="40" rx="20" fill="none" stroke="rgba(148,163,184,0.22)" strokeWidth="1" />
+    <rect x="6" y="4" width="144" height="40" rx="20" fill="none" stroke="url(#bp-stroke)" strokeWidth="1.9" strokeDasharray="88 262" strokeLinecap="round">
+      <animate attributeName="stroke-dashoffset" from="350" to="0" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+  </svg>
+  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8 }}>
+    <img src="assets/icons/portfolio.svg" width={17} height={17} />
+    <span style={{ fontSize: 13.5, fontWeight: 700, color: '#f8fafc', letterSpacing: '-0.2px' }}>Portfolio</span>
   </div>
 </div>
 ```
 
-```aura width=176 height=46 link="https://huggingface.co/Maoseavik" inline align=center
-<div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%', height: '100%' }}>
-  <div style={{ display: 'flex', width: 164, height: 42 }}>
-    <SocialMediaButton
-      icon="https://cdn.simpleicons.org/huggingface/FFD21E"
-      text="Hugging Face"
-      backgroundColor="#1c1608"
-      width={164}
-      height={42}
-      gradientStops={[
-        { offset: '0%', color: '#fde047' },
-        { offset: '15%', color: '#1c1608' },
-        { offset: '50%', color: '#f59e0b' },
-        { offset: '65%', color: '#ffffff' },
-        { offset: '85%', color: '#1c1608' },
-        { offset: '100%', color: '#78350f' },
-      ]}
-    />
+```aura width=182 height=48 link="https://huggingface.co/Maoseavik" inline align=center
+<div style={{
+  position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center',
+  width: '100%', height: '100%', fontFamily: 'Inter'
+}}>
+  <style>{`
+    @keyframes bh-glow { 0%, 100% { transform: translateX(18px); opacity: 0.45; } 50% { transform: translateX(-18px); opacity: 0.85; } }
+    #bh-orb { animation: bh-glow 4.8s ease-in-out infinite; }
+  `}</style>
+  <svg width="182" height="48" viewBox="0 0 182 48" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="bh-bg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stopColor="#1d1810" />
+        <stop offset="100%" stopColor="#120f09" />
+      </linearGradient>
+      <radialGradient id="bh-rad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stopColor="rgba(251,191,36,0.34)" />
+        <stop offset="100%" stopColor="rgba(251,191,36,0)" />
+      </radialGradient>
+      <linearGradient id="bh-stroke" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#fde047" />
+        <stop offset="50%" stopColor="#f59e0b" />
+        <stop offset="100%" stopColor="#fef3c7" />
+      </linearGradient>
+      <clipPath id="bh-clip">
+        <rect x="6" y="4" width="170" height="40" rx="20" />
+      </clipPath>
+    </defs>
+    <rect x="6" y="4" width="170" height="40" rx="20" fill="url(#bh-bg)" />
+    <g clipPath="url(#bh-clip)">
+      <ellipse id="bh-orb" cx="91" cy="40" rx="60" ry="22" fill="url(#bh-rad)" />
+    </g>
+    <rect x="6" y="4" width="170" height="40" rx="20" fill="none" stroke="rgba(251,191,36,0.24)" strokeWidth="1" />
+    <rect x="6" y="4" width="170" height="40" rx="20" fill="none" stroke="url(#bh-stroke)" strokeWidth="1.9" strokeDasharray="96 306" strokeLinecap="round">
+      <animate attributeName="stroke-dashoffset" from="402" to="0" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+  </svg>
+  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8 }}>
+    <img src="assets/icons/huggingface.svg" width={19} height={19} />
+    <span style={{ fontSize: 13.5, fontWeight: 700, color: '#fef9c3', letterSpacing: '-0.2px' }}>Hugging Face</span>
   </div>
 </div>
 ```
 
-```aura width=152 height=46 link="https://www.linkedin.com/in/mao-seavik-003a0a372" inline align=center
-<div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%', height: '100%' }}>
-  <div style={{ display: 'flex', width: 140, height: 42 }}>
-    <SocialMediaButton
-      icon="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
-      text="LinkedIn"
-      backgroundColor="#0a1929"
-      width={140}
-      height={42}
-      gradientStops={[
-        { offset: '0%', color: '#38bdf8' },
-        { offset: '15%', color: '#0a1929' },
-        { offset: '50%', color: '#0ea5e9' },
-        { offset: '65%', color: '#ffffff' },
-        { offset: '85%', color: '#0a1929' },
-        { offset: '100%', color: '#1e3a5f' },
-      ]}
-    />
+```aura width=156 height=48 link="https://www.linkedin.com/in/mao-seavik-003a0a372" inline align=center
+<div style={{
+  position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center',
+  width: '100%', height: '100%', fontFamily: 'Inter'
+}}>
+  <style>{`
+    @keyframes bl-glow { 0%, 100% { transform: translateX(-16px); opacity: 0.45; } 50% { transform: translateX(16px); opacity: 0.85; } }
+    #bl-orb { animation: bl-glow 5s ease-in-out infinite; }
+  `}</style>
+  <svg width="156" height="48" viewBox="0 0 156 48" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="bl-bg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stopColor="#0f1d2e" />
+        <stop offset="100%" stopColor="#08121f" />
+      </linearGradient>
+      <radialGradient id="bl-rad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stopColor="rgba(14,165,233,0.36)" />
+        <stop offset="100%" stopColor="rgba(14,165,233,0)" />
+      </radialGradient>
+      <linearGradient id="bl-stroke" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#38bdf8" />
+        <stop offset="50%" stopColor="#0284c7" />
+        <stop offset="100%" stopColor="#e0f2fe" />
+      </linearGradient>
+      <clipPath id="bl-clip">
+        <rect x="6" y="4" width="144" height="40" rx="20" />
+      </clipPath>
+    </defs>
+    <rect x="6" y="4" width="144" height="40" rx="20" fill="url(#bl-bg)" />
+    <g clipPath="url(#bl-clip)">
+      <ellipse id="bl-orb" cx="78" cy="40" rx="54" ry="22" fill="url(#bl-rad)" />
+    </g>
+    <rect x="6" y="4" width="144" height="40" rx="20" fill="none" stroke="rgba(56,189,248,0.24)" strokeWidth="1" />
+    <rect x="6" y="4" width="144" height="40" rx="20" fill="none" stroke="url(#bl-stroke)" strokeWidth="1.9" strokeDasharray="88 262" strokeLinecap="round">
+      <animate attributeName="stroke-dashoffset" from="175" to="-175" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+  </svg>
+  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8 }}>
+    <img src="assets/icons/linkedin.svg" width={17} height={17} />
+    <span style={{ fontSize: 13.5, fontWeight: 700, color: '#e0f2fe', letterSpacing: '-0.2px' }}>LinkedIn</span>
   </div>
 </div>
 ```
 
-```aura width=148 height=46 link="https://github.com/Seavik2142" inline align=center
-<div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%', height: '100%' }}>
-  <div style={{ display: 'flex', width: 136, height: 42 }}>
-    <SocialMediaButton
-      icon="https://cdn.simpleicons.org/github/ffffff"
-      text="GitHub"
-      backgroundColor="#141418"
-      width={136}
-      height={42}
-      gradientStops={[
-        { offset: '0%', color: '#ffffff' },
-        { offset: '15%', color: '#141418' },
-        { offset: '50%', color: '#34d399' },
-        { offset: '65%', color: '#ffffff' },
-        { offset: '85%', color: '#141418' },
-        { offset: '100%', color: '#555555' },
-      ]}
-    />
+```aura width=152 height=48 link="https://github.com/Seavik2142" inline align=center
+<div style={{
+  position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center',
+  width: '100%', height: '100%', fontFamily: 'Inter'
+}}>
+  <style>{`
+    @keyframes bg-glow { 0%, 100% { transform: translateX(16px); opacity: 0.45; } 50% { transform: translateX(-16px); opacity: 0.85; } }
+    #bg-orb { animation: bg-glow 4.6s ease-in-out infinite; }
+  `}</style>
+  <svg width="152" height="48" viewBox="0 0 152 48" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="bg-bg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stopColor="#14181b" />
+        <stop offset="100%" stopColor="#0c0e11" />
+      </linearGradient>
+      <radialGradient id="bg-rad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stopColor="rgba(52,211,153,0.34)" />
+        <stop offset="100%" stopColor="rgba(52,211,153,0)" />
+      </radialGradient>
+      <linearGradient id="bg-stroke" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#34d399" />
+        <stop offset="50%" stopColor="#38bdf8" />
+        <stop offset="100%" stopColor="#ffffff" />
+      </linearGradient>
+      <clipPath id="bg-clip">
+        <rect x="6" y="4" width="140" height="40" rx="20" />
+      </clipPath>
+    </defs>
+    <rect x="6" y="4" width="140" height="40" rx="20" fill="url(#bg-bg)" />
+    <g clipPath="url(#bg-clip)">
+      <ellipse id="bg-orb" cx="76" cy="40" rx="52" ry="22" fill="url(#bg-rad)" />
+    </g>
+    <rect x="6" y="4" width="140" height="40" rx="20" fill="none" stroke="rgba(148,163,184,0.22)" strokeWidth="1" />
+    <rect x="6" y="4" width="140" height="40" rx="20" fill="none" stroke="url(#bg-stroke)" strokeWidth="1.9" strokeDasharray="86 256" strokeLinecap="round">
+      <animate attributeName="stroke-dashoffset" from="256" to="-86" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+  </svg>
+  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8 }}>
+    <img src="assets/icons/github.svg" width={17} height={17} />
+    <span style={{ fontSize: 13.5, fontWeight: 700, color: '#f8fafc', letterSpacing: '-0.2px' }}>GitHub</span>
   </div>
 </div>
 ```
@@ -233,10 +319,9 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
 
   return (
     <div style={{
-      width: '100%', height: '100%', background: '#08080c',
+      width: '100%', height: '100%', background: '#09090e',
       display: 'flex', alignItems: 'center', justifyContent: 'center',
       fontFamily: 'Inter', borderRadius: 16,
-      border: '1px solid rgba(110,80,220,0.2)',
       position: 'relative', overflow: 'hidden',
     }}>
       <style>{`
@@ -245,7 +330,7 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
         #s-g1 { animation: st-drift 10s ease-in-out infinite; }
         #s-g2 { animation: st-drift-rev 12s ease-in-out infinite; }
       `}</style>
-      <svg width="860" height="120" style={{ position: 'absolute', top: 0, left: 0 }}>
+      <svg width="860" height="120" viewBox="0 0 860 120" style={{ position: 'absolute', top: 0, left: 0 }}>
         <defs>
           <radialGradient id="sg1" cx="50%" cy="50%" r="50%">
             <stop offset="0%" stopColor="rgba(110,20,210,0.52)" />
@@ -263,8 +348,9 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
         </defs>
         <ellipse id="s-g1" cx="220" cy="120" rx="220" ry="120" fill="url(#sg1)" />
         <ellipse id="s-g2" cx="650" cy="115" rx="210" ry="115" fill="url(#sg2)" />
-        <rect x="1" y="1" width="858" height="118" rx="16" fill="none" stroke="url(#st-beam)" strokeWidth="1.6" strokeDasharray="210 1750" strokeLinecap="round" opacity="0.85">
-          <animate attributeName="stroke-dashoffset" from="1960" to="0" dur="11s" repeatCount="indefinite" />
+        <rect x="1" y="1" width="858" height="118" rx="15" fill="none" stroke="rgba(148,163,184,0.2)" strokeWidth="1.2" />
+        <rect x="1" y="1" width="858" height="118" rx="15" fill="none" stroke="url(#st-beam)" strokeWidth="1.9" strokeDasharray="220 1730" strokeLinecap="round" opacity="0.9">
+          <animate attributeName="stroke-dashoffset" from="1950" to="0" dur="10s" repeatCount="indefinite" />
         </rect>
       </svg>
 
@@ -317,10 +403,10 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
 
   return (
     <div style={{
-      width: '100%', height: '100%', background: '#08080c',
+      width: '100%', height: '100%', background: '#09090e',
       display: 'flex', flexDirection: 'column', justifyContent: 'center',
       padding: '22px 30px', gap: 15, fontFamily: 'Inter',
-      borderRadius: 16, border: '1px solid rgba(110,80,220,0.2)',
+      borderRadius: 16,
       position: 'relative', overflow: 'hidden',
     }}>
       <style>{`
@@ -329,7 +415,7 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
         #ts-g1 { animation: ts-f1 11s ease-in-out infinite; }
         #ts-g2 { animation: ts-f2 13s ease-in-out infinite; }
       `}</style>
-      <svg width="860" height="196" style={{ position: 'absolute', top: 0, left: 0 }}>
+      <svg width="860" height="196" viewBox="0 0 860 196" style={{ position: 'absolute', top: 0, left: 0 }}>
         <defs>
           <radialGradient id="tsg1" cx="50%" cy="50%" r="50%">
             <stop offset="0%" stopColor="rgba(115,20,215,0.52)" />
@@ -347,8 +433,9 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
         </defs>
         <ellipse id="ts-g1" cx="180" cy="188" rx="250" ry="145" fill="url(#tsg1)" />
         <ellipse id="ts-g2" cx="680" cy="30" rx="220" ry="130" fill="url(#tsg2)" />
-        <rect x="1" y="1" width="858" height="194" rx="16" fill="none" stroke="url(#ts-beam)" strokeWidth="1.6" strokeDasharray="240 1870" strokeLinecap="round" opacity="0.85">
-          <animate attributeName="stroke-dashoffset" from="2110" to="0" dur="12s" repeatCount="indefinite" />
+        <rect x="1" y="1" width="858" height="194" rx="15" fill="none" stroke="rgba(148,163,184,0.2)" strokeWidth="1.2" />
+        <rect x="1" y="1" width="858" height="194" rx="15" fill="none" stroke="url(#ts-beam)" strokeWidth="1.9" strokeDasharray="240 1860" strokeLinecap="round" opacity="0.9">
+          <animate attributeName="stroke-dashoffset" from="2100" to="0" dur="11s" repeatCount="indefinite" />
         </rect>
       </svg>
 
@@ -424,17 +511,17 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
 
   return (
     <div style={{
-      width: '100%', height: '100%', background: '#08080c',
+      width: '100%', height: '100%', background: '#09090e',
       display: 'flex', flexDirection: 'column', justifyContent: 'center',
       padding: '20px 30px', gap: 14, fontFamily: 'Inter',
-      borderRadius: 16, border: '1px solid rgba(110,80,220,0.2)',
+      borderRadius: 16,
       position: 'relative', overflow: 'hidden',
     }}>
       <style>{`
         @keyframes lang-drift { 0%, 100% { transform: translateX(0px); opacity: 0.6; } 50% { transform: translateX(240px); opacity: 0.95; } }
         #lg-orb { animation: lang-drift 12s ease-in-out infinite; }
       `}</style>
-      <svg width="860" height="120" style={{ position: 'absolute', top: 0, left: 0 }}>
+      <svg width="860" height="120" viewBox="0 0 860 120" style={{ position: 'absolute', top: 0, left: 0 }}>
         <defs>
           <radialGradient id="lgg1" cx="50%" cy="50%" r="50%">
             <stop offset="0%" stopColor="rgba(56,189,248,0.36)" />
@@ -447,8 +534,9 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
           </linearGradient>
         </defs>
         <ellipse id="lg-orb" cx="200" cy="115" rx="220" ry="110" fill="url(#lgg1)" />
-        <rect x="1" y="1" width="858" height="118" rx="16" fill="none" stroke="url(#lg-beam)" strokeWidth="1.6" strokeDasharray="210 1750" strokeLinecap="round" opacity="0.85">
-          <animate attributeName="stroke-dashoffset" from="1960" to="0" dur="10s" repeatCount="indefinite" />
+        <rect x="1" y="1" width="858" height="118" rx="15" fill="none" stroke="rgba(148,163,184,0.2)" strokeWidth="1.2" />
+        <rect x="1" y="1" width="858" height="118" rx="15" fill="none" stroke="url(#lg-beam)" strokeWidth="1.9" strokeDasharray="220 1730" strokeLinecap="round" opacity="0.9">
+          <animate attributeName="stroke-dashoffset" from="1950" to="0" dur="9.5s" repeatCount="indefinite" />
         </rect>
       </svg>
 
