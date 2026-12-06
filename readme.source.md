@@ -577,6 +577,3 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
   );
 })()
 ```
-
-<br />
-<p align="center"><sub>powered by <a href="https://github.com/collectioneur/readme-aura">readme-aura</a></sub></p>
