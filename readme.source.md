@@ -99,7 +99,7 @@
       </div>
     </div>
     <div style={{ display: 'flex', fontSize: 15, color: 'rgba(196,181,253,0.92)', fontWeight: 500, letterSpacing: '0.2px' }}>
-      Machine Learning Engineer &amp; Data Science Developer · Phnom Penh, Cambodia
+      Machine Learning Engineer &amp; Software Development · Phnom Penh, Cambodia
     </div>
     <div style={{ display: 'flex', gap: 8, marginTop: 6, flexWrap: 'wrap' }}>
       {['PyTorch', 'TensorFlow', 'Hugging Face', 'LangChain', 'Scikit-learn', 'FastAPI'].map(function(tag) {
@@ -379,7 +379,7 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
 
 ---
 
-### ML Engineering & Data Science Stack
+### ML Engineering & Software Development Stack
 
 ```aura width=860 height=196
 (function() {
