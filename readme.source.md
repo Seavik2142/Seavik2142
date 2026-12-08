@@ -381,23 +381,33 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
 
 ### ML Engineering & Software Development Stack
 
-```aura width=860 height=196
+```aura width=860 height=284
 (function() {
   var categories = [
     {
-      title: 'ML & LLMs',
-      color: '#a78bfa',
-      items: ['PyTorch', 'TensorFlow', 'Hugging Face', 'LangChain', 'PEFT / LoRA', 'GGUF'],
-    },
-    {
-      title: 'Data Science',
-      color: '#34d399',
-      items: ['NumPy', 'Pandas', 'Scikit-learn', 'Matplotlib', 'Jupyter', 'Streamlit'],
-    },
-    {
-      title: 'Backend & Ops',
+      title: 'Frontend',
       color: '#38bdf8',
-      items: ['Python', 'FastAPI', 'Flask', 'TypeScript', 'PostgreSQL', 'Docker'],
+      items: ['JavaScript', 'HTML', 'CSS', 'React', 'TypeScript'],
+    },
+    {
+      title: 'Backend',
+      color: '#a78bfa',
+      items: ['Python', 'PHP', 'PyTorch', 'FastAPI', 'Flask', 'Laravel'],
+    },
+    {
+      title: 'Database',
+      color: '#34d399',
+      items: ['PostgreSQL', 'Oracle'],
+    },
+    {
+      title: 'Ops',
+      color: '#fbbf24',
+      items: ['Docker', 'AWS', 'Render', 'Oracle Cloud'],
+    },
+    {
+      title: 'Studying',
+      color: '#f472b6',
+      items: ['Jupyter', 'Pandas', 'NumPy', 'Streamlit'],
     },
   ];
 
@@ -415,7 +425,7 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
         #ts-g1 { animation: ts-f1 11s ease-in-out infinite; }
         #ts-g2 { animation: ts-f2 13s ease-in-out infinite; }
       `}</style>
-      <svg width="860" height="196" viewBox="0 0 860 196" style={{ position: 'absolute', top: 0, left: 0 }}>
+      <svg width="860" height="284" viewBox="0 0 860 284" style={{ position: 'absolute', top: 0, left: 0 }}>
         <defs>
           <radialGradient id="tsg1" cx="50%" cy="50%" r="50%">
             <stop offset="0%" stopColor="rgba(115,20,215,0.52)" />
@@ -431,11 +441,11 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
             <stop offset="100%" stopColor="#34d399" />
           </linearGradient>
         </defs>
-        <ellipse id="ts-g1" cx="180" cy="188" rx="250" ry="145" fill="url(#tsg1)" />
+        <ellipse id="ts-g1" cx="180" cy="274" rx="260" ry="170" fill="url(#tsg1)" />
         <ellipse id="ts-g2" cx="680" cy="30" rx="220" ry="130" fill="url(#tsg2)" />
-        <rect x="1" y="1" width="858" height="194" rx="15" fill="none" stroke="rgba(148,163,184,0.2)" strokeWidth="1.2" />
-        <rect x="1" y="1" width="858" height="194" rx="15" fill="none" stroke="url(#ts-beam)" strokeWidth="1.9" strokeDasharray="240 1860" strokeLinecap="round" opacity="0.9">
-          <animate attributeName="stroke-dashoffset" from="2100" to="0" dur="11s" repeatCount="indefinite" />
+        <rect x="1" y="1" width="858" height="282" rx="15" fill="none" stroke="rgba(148,163,184,0.2)" strokeWidth="1.2" />
+        <rect x="1" y="1" width="858" height="282" rx="15" fill="none" stroke="url(#ts-beam)" strokeWidth="1.9" strokeDasharray="250 2004" strokeLinecap="round" opacity="0.9">
+          <animate attributeName="stroke-dashoffset" from="2254" to="0" dur="11s" repeatCount="indefinite" />
         </rect>
       </svg>
 
@@ -446,7 +456,7 @@ Machine Learning Engineer based in Cambodia specializing in deep learning and op
         {categories.map(function(cat) {
           return (
             <div key={cat.title} style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-              <div style={{ display: 'flex', fontSize: 11, fontWeight: 700, color: cat.color, letterSpacing: '0.8px', width: 108 }}>
+              <div style={{ display: 'flex', fontSize: 11, fontWeight: 700, color: cat.color, letterSpacing: '0.8px', width: 108, flexShrink: 0 }}>
                 {cat.title.toUpperCase()}
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
