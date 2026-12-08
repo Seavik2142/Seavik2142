@@ -99,7 +99,7 @@
       </div>
     </div>
     <div style={{ display: 'flex', fontSize: 15, color: 'rgba(196,181,253,0.92)', fontWeight: 500, letterSpacing: '0.2px' }}>
-      Machine Learning Engineer &amp; Software Development · Phnom Penh, Cambodia
+      Software Engineer · Phnom Penh, Cambodia
     </div>
     <div style={{ display: 'flex', gap: 8, marginTop: 6, flexWrap: 'wrap' }}>
       {['PyTorch', 'TensorFlow', 'Hugging Face', 'LangChain', 'Scikit-learn', 'FastAPI'].map(function(tag) {
